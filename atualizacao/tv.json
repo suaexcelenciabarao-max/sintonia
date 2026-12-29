@@ -1,0 +1,9 @@
+{
+  "versionCode": 32,
+  "version": "1.0 beta 6",
+  "notes": [
+    "O app agora avisa quando sai uma versão nova e se atualiza sozinho"
+  ],
+  "apk": "https://github.com/suaexcelenciabarao-max/sintonia/releases/download/2026.12.29/Sintonia-TV.apk",
+  "sha256": "3c34f3b45f2e193c5bfafbcbce1388d4ac5fbd06152b27ad25413632a0dc7868"
+}
