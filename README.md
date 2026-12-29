@@ -13,7 +13,13 @@ TV ao vivo, filmes, séries e os jogos do dia, com a lista que você já tem.
 
 > O Sintonia é só o player. Ele **não fornece canais, filmes, séries nem listas**: você usa a lista do serviço que contratou e responde pelo que assiste.
 
-<!-- TELAS -->
+<p align="center">
+<img src="imagens/jogos.png" alt="Jogos do dia, com placar e canal" width="240">
+<img src="imagens/opcoes.png" alt="Opções durante um canal" width="240">
+<img src="imagens/atualizacao.png" alt="Aviso de versão nova" width="240"><br>
+<sub>Telas do celular, com canais e filmes de exemplo.</sub>
+</p>
+
 ## O que ele faz
 
 - **TV ao vivo** com guia de programação, favoritos em grupos e vários canais na mesma tela
