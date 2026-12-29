@@ -11,6 +11,8 @@ TV ao vivo, filmes, séries e os jogos do dia, com a lista que você já tem.
 <a href="https://github.com/suaexcelenciabarao-max/sintonia/releases/latest/download/Sintonia-Celular.apk"><img src="https://img.shields.io/badge/Baixar_para_celular-FF6B4A?style=for-the-badge&logo=android&logoColor=white" alt="Baixar para celular" height="42"></a>
 </p>
 
+<p align="center">Na TV, com o app <b>Downloader</b>, digite o código <b>1776989</b></p>
+
 > O Sintonia é só o player. Ele **não fornece canais, filmes, séries nem listas**: você usa a lista do serviço que contratou e responde pelo que assiste.
 
 <p align="center">
@@ -42,8 +44,10 @@ Aceita lista M3U ou usuário e senha (Xtream Codes).
 **Na TV ou TV box com Android TV ou Google TV**
 
 1. Na TV, instale o app **Downloader**, da loja da própria TV.
-2. Digite nele: `github.com/suaexcelenciabarao-max/sintonia/releases/latest/download/Sintonia-TV.apk`
+2. Digite o código **`1776989`** e espere alguns segundos: o download começa sozinho.
 3. Quando a TV pedir, permita que o Downloader instale apps e confirme.
+
+O código sempre baixa a versão mais nova. Se ele não abrir, digite o endereço completo: `github.com/suaexcelenciabarao-max/sintonia/releases/latest/download/Sintonia-TV.apk`
 
 Funciona do Android 6 em diante. TVs Samsung e LG não instalam apps do Android.
 
