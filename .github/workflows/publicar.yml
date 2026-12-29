@@ -1,0 +1,41 @@
+# Roda quando os pacotes novos chegam neste ramo: junta as partes do Windows, cria a versão com os três arquivos
+# e só depois avisa os aplicativos instalados, trocando atualizacao/*.json no ramo principal.
+name: Publicar versão
+on:
+  push:
+    branches: [pacotes]
+permissions:
+  contents: write
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          path: pacotes
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          path: principal
+      - name: Conferir os arquivos
+        working-directory: pacotes
+        run: |
+          cat Sintonia-Windows.exe.?? > Sintonia-Windows.exe
+          for a in tv:Sintonia-TV.apk celular:Sintonia-Celular.apk windows:Sintonia-Windows.exe; do
+            echo "$(jq -r .sha256 ${a%%:*}.json)  ${a##*:}" | sha256sum -c -
+          done
+      - name: Criar a versão
+        working-directory: pacotes
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: gh release create "$(cat versao.txt)" Sintonia-TV.apk Sintonia-Celular.apk Sintonia-Windows.exe --target main --title "$(cat titulo.txt)" --notes-file notas.md --latest
+      - name: Avisar os aplicativos
+        run: |
+          mkdir -p principal/atualizacao
+          cp pacotes/tv.json pacotes/celular.json pacotes/windows.json principal/atualizacao/
+          cd principal
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add atualizacao
+          git diff --cached --quiet || { git commit -m "Aviso da versão $(cat ../pacotes/versao.txt)"; git push; }
