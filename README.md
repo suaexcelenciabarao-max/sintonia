@@ -25,100 +25,112 @@ feito em português para <b>Android TV</b> e <b>celular Android</b>.
 
 ## Muito mais que um player
 
-### TV ao vivo
-**Sua programação sempre em sintonia.**<br>
-Veja o que está passando agora e o que vem a seguir, com o guia de programação sempre à mão. Você abre o app e já encontra o que assistir.
+### <img src="imagens/icones/canais.svg" width="28" align="top" alt=""> TV ao vivo
 
-### Filmes e séries
-**Sua próxima história começa aqui.**<br>
-Sinopse, elenco e trailer para escolher bem. Parou no meio? O Sintonia guarda o ponto e continua de onde você estava.
+- Guia com o que está passando agora e o que vem depois
+- **Pegou o filme pela metade?** Se ele também estiver na sua lista, o Sintonia reconhece e abre **do começo**
+- **Canal avulso:** tem só o link de um canal? Adicione sem precisar de uma lista inteira
 
-### Esportes
-**A emoção vai além da transmissão.**<br>
-Jogos do dia, placar ao vivo, estatísticas, tabela e o canal informado para cada partida. Você recebe aviso de jogo começando e de gol sem que o vídeo pare.
+### <img src="imagens/icones/pausa.svg" width="28" align="top" alt=""> Pausa no canal ao vivo
 
-### Multitela
-**Dois jogos na mesma hora? Veja os dois.**<br>
-Coloque até 4 canais na mesma tela e escolha de qual deles sai o som. A quantidade depende de quantas telas a sua lista permite ao mesmo tempo.
+- **Pause o canal**, vá atender a porta e continue de onde parou
+- Volte no tempo nos canais em que o provedor guarda a programação
 
-### Favoritos do seu jeito
-**Seus canais, na sua ordem.**<br>
-Monte grupos de favoritos e deixe na frente o que você realmente assiste.
+### <img src="imagens/icones/esportes.svg" width="28" align="top" alt=""> Esportes
 
-### Perfis e área infantil
-**Um Sintonia para cada pessoa da casa.**<br>
-Cada um com seu avatar, seus favoritos e seu histórico. As crianças ganham um espaço só delas, e o PIN protege o resto.
+- **Estatísticas durante o jogo**, sem sair da partida
+- Placar ao vivo, escalações, lance a lance e classificação
+- Jogos do dia com o canal informado para cada um
+- Aviso de jogo começando e de gol, sem parar o vídeo
 
-### Busca por texto ou voz
-**Falou, achou.**<br>
-Procure canais, filmes e séries digitando ou falando.
+### <img src="imagens/icones/gravar.svg" width="28" align="top" alt=""> Gravação
 
-## Só no celular
+- Grave o programa inteiro ou só um trecho
+- **Na TV:** grave o lance e mande para o celular pelo QR Code
+- **No celular:** grave o canal e compartilhe o trecho na hora
+- Agende pelo guia, e ele grava sozinho no horário
 
-**O entretenimento vai com você.**
+### <img src="imagens/icones/multitela.svg" width="28" align="top" alt=""> Multitela
+
+- Até **4 canais ao mesmo tempo**, conforme o limite da sua lista
+- Você escolhe de qual deles sai o som
+
+### <img src="imagens/icones/filmes.svg" width="28" align="top" alt=""> Filmes e séries
+
+- Sinopse, elenco e trailer
+- Continue de onde parou
+
+### <img src="imagens/icones/infantil.svg" width="28" align="top" alt=""> Área infantil com controle dos pais
+
+- **Protegida por PIN:** a criança não sai do espaço dela sem a senha
+- **Tempo de tela:** defina quanto ela pode assistir por dia. Acabou o tempo, só um adulto libera mais
+- Só conteúdo infantil, com visual próprio
+
+### <img src="imagens/icones/favoritos.svg" width="28" align="top" alt=""> Perfis e favoritos
+
+- Um perfil para cada pessoa, com avatar, favoritos e histórico próprios
+- Grupos de canais na ordem que você quiser
+
+### <img src="imagens/icones/busca.svg" width="28" align="top" alt=""> Busca por texto ou voz
+
+- Canais, filmes e séries, digitando ou falando
+
+## <img src="imagens/icones/celular.svg" width="28" align="top" alt=""> Só no celular
 
 | Recurso | O que faz |
 |:--|:--|
-| **Janelinha** | O vídeo continua por cima dos outros aplicativos |
+| **Picture-in-picture** | A janelinha com o vídeo fica por cima dos outros aplicativos |
 | **Som com a tela apagada** | Bloqueie o celular e continue ouvindo |
 | **Transmitir para a TV** | Envie para Chromecast e TVs Samsung e LG compatíveis |
-| **Baixar para ver depois** | Filmes e episódios sem precisar de internet |
-| **Compartilhar** | Jogos, filmes e programação viram imagem pronta para o Story e o feed |
-| **Widget** | Seus canais, seu time e o que você estava vendo, direto na tela inicial |
-| **Vídeo no cantinho** | Arraste para baixo e continue navegando sem parar de assistir |
-| **Puxar para atualizar** | Placares e canais em dia com um gesto |
+| **Baixar** | Filmes e episódios para ver sem internet |
+| **Compartilhar** | Jogos, filmes e programação viram imagem para o Story e o feed |
+| **Widget** | Seus canais e seu time na tela inicial |
 
-## Só na Android TV
-
-**A tela grande em outra sintonia.**
+## <img src="imagens/icones/tv.svg" width="28" align="top" alt=""> Só na Android TV
 
 | Recurso | O que faz |
 |:--|:--|
-| **Feito para o controle remoto** | Tudo a poucos toques, com canais e trailers tocando sozinhos no Início |
-| **Painel do jogo** | A partida em destaque e as estatísticas ao lado |
-| **Próximo jogo** | Acabou a partida? O Sintonia chama você para outra |
-| **Trecho no celular** | Grave um momento e leve para o celular pelo QR Code |
-| **Gravação agendada** | Escolha no guia, e o Sintonia grava na hora certa |
-| **Entrada pelo celular** | Aponte a câmera para o QR Code e preencha sua lista sem digitar na TV |
-| **Sua marca** | Sua logo ou seu anúncio sobre o vídeo, ideal para bares e comércios |
+| **Controle remoto** | Navegação simples, com canais e trailers tocando sozinhos no Início |
+| **Painel do jogo** | A partida grande e as estatísticas ao lado |
+| **Próximo jogo** | Acabou a partida? Ele chama você para outra |
+| **Entrada pelo celular** | Leia o QR Code e preencha sua lista sem digitar na TV |
+| **Sua marca** | Sua logo ou anúncio sobre o vídeo, para bares e comércios |
 
-## Comece agora
+## <img src="imagens/icones/comecar.svg" width="28" align="top" alt=""> Comece agora
 
-Você só precisa da sua **lista M3U** ou do **usuário e senha** do seu provedor. Tem mais de uma lista? Pode usar todas.
+Entre com **lista M3U**, **usuário e senha** ou um **canal avulso**. Pode usar mais de uma lista.
 
-### Na TV ou TV box
+**Na TV ou TV box**
 
 1. Instale o app **Downloader** pela loja da TV.
-2. Digite o código **`1776989`** e espere alguns segundos: o download começa sozinho.
-3. Quando a TV pedir, permita que o Downloader instale apps e confirme.
+2. Digite o código **`1776989`** e espere alguns segundos.
+3. Permita que o Downloader instale apps e confirme.
 
-Se o código não abrir, digite o endereço completo: `github.com/suaexcelenciabarao-max/sintonia/releases/latest/download/Sintonia-TV.apk`
+Se o código não abrir, use o endereço: `github.com/suaexcelenciabarao-max/sintonia/releases/latest/download/Sintonia-TV.apk`
 
-### No celular
+**No celular**
 
 1. Toque em **[Baixar para celular](https://github.com/suaexcelenciabarao-max/sintonia/releases/latest/download/Sintonia-Celular.apk)**.
-2. Abra o arquivo baixado. Se o Android pedir, permita instalar por essa fonte.
-3. Abra o Sintonia e entre com a sua lista.
+2. Abra o arquivo e permita a instalação.
+3. Entre com a sua lista.
 
-Funciona do Android 6 em diante, em aparelhos com Android TV ou Google TV e em celulares Android. TVs Samsung e LG não instalam apps do Android.
+Precisa de Android 6 ou mais novo. TVs Samsung e LG não instalam apps do Android.
 
-## Sempre na versão mais nova
+## <img src="imagens/icones/atualizar.svg" width="28" align="top" alt=""> Atualizações
 
-**Baixe uma vez. O Sintonia avisa quando tem novidade.**
+- O app avisa quando sai versão nova. É só tocar em **Atualizar**, e nada seu se perde
+- Para conferir na hora: **Configurações → Atualização**
+- Na primeira vez, o Android pede sua permissão. Depois, do Android 12 em diante, ele pode se atualizar sozinho
 
-- O aviso aparece no próprio app, e é só escolher **Atualizar**. Suas listas, perfis, favoritos e histórico continuam no lugar.
-- Para conferir na hora, vá em **Configurações → Atualização**.
-- Na primeira vez, o Android pede para liberar o Sintonia a instalar atualizações. Depois disso, do Android 12 em diante, ele pode se atualizar sozinho quando você sai do app.
+Tem o Sintonia TV até a 1.0 beta 5 ou o Celular até a 1.0 beta 8? Baixe aqui uma vez e instale por cima.
 
-Já usa o Sintonia TV até a 1.0 beta 5 ou o Celular até a 1.0 beta 8? Baixe aqui uma vez e instale por cima.
+O app está em fase beta. Problema ou ideia? [Conte aqui](https://github.com/suaexcelenciabarao-max/sintonia/issues).
 
-O Sintonia está em fase beta. Encontrou um problema ou teve uma ideia? [Conte aqui](https://github.com/suaexcelenciabarao-max/sintonia/issues).
-
-## Importante
+## <img src="imagens/icones/aviso.svg" width="28" align="top" alt=""> Importante
 
 > O Sintonia é um player. Ele **não fornece, não vende e não distribui** listas, canais ou assinaturas. Você usa a lista do serviço que contratou e é responsável pelo que assiste.
 
-## Código
+## <img src="imagens/icones/codigo.svg" width="28" align="top" alt=""> Código
 
 Feito em Kotlin com Jetpack Compose. A pasta [`tv`](tv) é o app da TV e a [`celular`](celular), o do celular.
 
@@ -129,6 +141,6 @@ cd celular   && gradle :app:assembleCelularRelease
 
 Precisa de JDK 17 ou mais novo, Gradle 8.13 ou mais novo e Android SDK 35. A chave de assinatura não está aqui, então um APK montado por você não atualiza o app oficial.
 
-Licença [GPL-3.0](LICENSE). O som Dolby e DTS usa o decodificador FFmpeg do [Jellyfin](https://github.com/jellyfin/jellyfin-androidx-media), também GPL-3.0. A letra é a Outfit, sob a licença SIL Open Font 1.1.
+Licença [GPL-3.0](LICENSE). O som Dolby e DTS usa o decodificador FFmpeg do [Jellyfin](https://github.com/jellyfin/jellyfin-androidx-media), também GPL-3.0. A letra é a Outfit, sob a licença SIL Open Font 1.1. Os ícones são os Material Symbols do Google, sob a licença Apache 2.0.
 
 <p align="center"><sub>Feito por B@rão</sub></p>
