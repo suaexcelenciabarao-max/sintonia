@@ -4,23 +4,23 @@
 
 <p align="center">
 TV ao vivo, filmes, séries e esportes em um só aplicativo,<br>
-feito em português para <b>Android TV</b> e <b>celular Android</b>.
+feito em português para <b>Android TV</b>, <b>celular Android</b> e <b>Windows</b>.
 </p>
 
 <p align="center">
 <a href="https://github.com/suaexcelenciabarao-max/sintonia/releases/latest/download/Sintonia-TV.apk"><img src="https://img.shields.io/badge/Baixar_para_TV-FF6B4A?style=for-the-badge" alt="Baixar para TV" height="42"></a>
 &nbsp;
 <a href="https://github.com/suaexcelenciabarao-max/sintonia/releases/latest/download/Sintonia-Celular.apk"><img src="https://img.shields.io/badge/Baixar_para_celular-FF6B4A?style=for-the-badge" alt="Baixar para celular" height="42"></a>
+&nbsp;
+<a href="https://github.com/suaexcelenciabarao-max/sintonia/releases/latest/download/Sintonia-Windows.exe"><img src="https://img.shields.io/badge/Baixar_para_Windows-FF6B4A?style=for-the-badge" alt="Baixar para Windows" height="42"></a>
 </p>
 
 <p align="center">Vai instalar na TV? Abra o app <b>Downloader</b> e digite o código</p>
 <h1 align="center">1776989</h1>
 
 <p align="center">
-<img src="imagens/jogos.png" alt="Jogos do dia, com placar e canal" width="240">
-<img src="imagens/filme.png" alt="Ficha de um filme, com sinopse e elenco" width="240">
-<img src="imagens/opcoes.png" alt="Opções durante um canal" width="240"><br>
-<sub>Telas do celular, com canais e filmes de exemplo.</sub>
+<img src="imagens/sala.jpg" alt="Sintonia na TV da sala" width="375">
+<img src="imagens/aparelhos.jpg" alt="Sintonia na TV e no celular" width="419">
 </p>
 
 ## Muito mais que um player
@@ -48,6 +48,7 @@ feito em português para <b>Android TV</b> e <b>celular Android</b>.
 - Grave o programa inteiro ou só um trecho
 - **Na TV:** grave o lance e mande para o celular pelo QR Code
 - **No celular:** grave o canal e compartilhe o trecho na hora
+- **No Windows:** a gravação fica em Downloads, pronta para usar
 - Agende pelo guia, e ele grava sozinho no horário
 
 ### <img src="imagens/icones/multitela.svg" width="28" align="top" alt=""> Multitela
@@ -93,8 +94,16 @@ feito em português para <b>Android TV</b> e <b>celular Android</b>.
 | **Controle remoto** | Navegação simples, com canais e trailers tocando sozinhos no Início |
 | **Painel do jogo** | A partida grande e as estatísticas ao lado |
 | **Próximo jogo** | Acabou a partida? Ele chama você para outra |
-| **Entrada pelo celular** | Leia o QR Code e preencha sua lista sem digitar na TV |
 | **Sua marca** | Sua logo ou anúncio sobre o vídeo, para bares e comércios |
+
+## <img src="imagens/icones/windows.svg" width="28" align="top" alt=""> Só no Windows
+
+| Recurso | O que faz |
+|:--|:--|
+| **Dois monitores** | Divida a multitela: duas em cada monitor, ou o jogo em um e as estatísticas no outro |
+| **Janelinha** | O vídeo fica por cima enquanto você usa o computador |
+| **Mouse e teclado** | Arraste as fileiras com o mouse, volte com o botão direito e use F11 para tela cheia |
+| **Gravação em MP4** | Guarde no computador ou mande para o celular |
 
 ## <img src="imagens/icones/comecar.svg" width="28" align="top" alt=""> Comece agora
 
@@ -114,11 +123,19 @@ Se o código não abrir, use o endereço: `github.com/suaexcelenciabarao-max/sin
 2. Abra o arquivo e permita a instalação.
 3. Entre com a sua lista.
 
-Precisa de Android 6 ou mais novo. TVs Samsung e LG não instalam apps do Android.
+**No Windows**
+
+1. Clique em **[Baixar para Windows](https://github.com/suaexcelenciabarao-max/sintonia/releases/latest/download/Sintonia-Windows.exe)**.
+2. Abra o arquivo e clique em **Instalar**.
+3. Se o Windows mostrar um aviso azul, clique em **Mais informações** e em **Executar assim mesmo**. Ele aparece porque o programa é novo e ainda não tem assinatura digital.
+
+Precisa de Android 6 ou mais novo, ou Windows 10 ou 11 de 64 bits. TVs Samsung e LG não instalam apps do Android.
 
 ## <img src="imagens/icones/atualizar.svg" width="28" align="top" alt=""> Atualizações
 
-- O app avisa quando sai versão nova. É só tocar em **Atualizar**, e nada seu se perde
+- O app procura versão nova sozinho. Você não perde listas, perfis, favoritos nem histórico
+- **No Windows:** ele baixa sem atrapalhar e troca a versão quando você fecha o programa
+- **Na TV e no celular:** ele avisa, e é só tocar em **Atualizar**
 - Para conferir na hora: **Configurações → Atualização**
 - Na primeira vez, o Android pede sua permissão. Depois, do Android 12 em diante, ele pode se atualizar sozinho
 
@@ -130,17 +147,4 @@ O app está em fase beta. Problema ou ideia? [Conte aqui](https://github.com/sua
 
 > O Sintonia é um player. Ele **não fornece, não vende e não distribui** listas, canais ou assinaturas. Você usa a lista do serviço que contratou e é responsável pelo que assiste.
 
-## <img src="imagens/icones/codigo.svg" width="28" align="top" alt=""> Código
-
-Feito em Kotlin com Jetpack Compose. A pasta [`tv`](tv) é o app da TV e a [`celular`](celular), o do celular.
-
-```
-cd tv        && gradle :app:assembleRelease
-cd celular   && gradle :app:assembleCelularRelease
-```
-
-Precisa de JDK 17 ou mais novo, Gradle 8.13 ou mais novo e Android SDK 35. A chave de assinatura não está aqui, então um APK montado por você não atualiza o app oficial.
-
-Licença [GPL-3.0](LICENSE). O som Dolby e DTS usa o decodificador FFmpeg do [Jellyfin](https://github.com/jellyfin/jellyfin-androidx-media), também GPL-3.0. A letra é a Outfit, sob a licença SIL Open Font 1.1. Os ícones são os Material Symbols do Google, sob a licença Apache 2.0.
-
-<p align="center"><sub>Feito por B@rão</sub></p>
+<p align="center"><sub>Feito por B@rão · <a href="CREDITOS.md">Licença e créditos</a></sub></p>

@@ -1,0 +1,6 @@
+﻿O Sintonia Windows usa programas livres de outras pessoas:
+mpv e FFmpeg (GPL versão 3), https://mpv.io e https://ffmpeg.org, montados por https://github.com/shinchiro/mpv-winbuild-cmake
+OpenJDK (GPL versão 2 com exceção Classpath), https://openjdk.org
+Kotlin, Compose Multiplatform, Skiko, AndroidX, kotlinx, OkHttp, Okio, Coil, Gson, JNA, SQLite (Apache 2.0 e domínio público), JSON-java, kXML
+Fonte Outfit (SIL Open Font License)
+O código do Sintonia está em https://github.com/suaexcelenciabarao-max/sintonia (GPL versão 3)

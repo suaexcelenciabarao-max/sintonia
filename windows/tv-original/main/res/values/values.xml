@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Sintonia</string>
+    <color name="ink">#0B0D12</color>
+    <style name="Theme.Sintonia" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/ink</item>
+        <item name="android:windowFullscreen">true</item>
+        <item name="android:colorAccent">#FF6A4D</item>
+    </style>
+    <style name="Theme.Sintonia.Alert" parent="Theme.Sintonia">
+        <item name="android:windowIsTranslucent">true</item>
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:backgroundDimEnabled">false</item>
+    </style>
+</resources>
