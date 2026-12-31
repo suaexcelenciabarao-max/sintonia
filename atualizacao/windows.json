@@ -1,9 +1,11 @@
 {
-  "versionCode": 240,
-  "version": "1.0 beta",
+  "versionCode": 241,
+  "version": "1.0 beta 2",
   "notes": [
-    "Primeira versão do Sintonia para Windows"
+    "Arraste a janelinha para qualquer lugar da tela",
+    "Aumente ou diminua puxando os cantos ou as bordas",
+    "Vale para um canal, filme ou a multitela"
   ],
-  "exe": "https://github.com/suaexcelenciabarao-max/sintonia/releases/download/2026.12.29-2/Sintonia-Windows.exe",
-  "sha256": "eb890f03c9c2e4d2f86bd48a4af6e27f7128ac60af327fa2d121ba3e92eae28f"
+  "exe": "https://github.com/suaexcelenciabarao-max/sintonia/releases/download/2026.12.31/Sintonia-Windows.exe",
+  "sha256": "8a11af49d4b9a8024fc6585bbb767f6e72e8867859fd425460b364976e2ea5ce"
 }
