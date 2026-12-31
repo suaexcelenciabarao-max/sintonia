@@ -19,6 +19,8 @@ object Test { var vm: tv.sintonia.app.AppVm? = null; val shots = HashMap<String,
             "sai" -> { File(dir, "pronto.txt").writeText("ok"); Shut.run(); Runtime.getRuntime().halt(0) }; "minimiza" -> SwingUtilities.invokeAndWait { (w as java.awt.Frame).let { f -> f.extendedState = f.extendedState or java.awt.Frame.ICONIFIED } }
             "restaura" -> SwingUtilities.invokeAndWait { Desk.raise++ }
             "aviso" -> SwingUtilities.invokeAndWait { val g = b == "gol"; tv.sintonia.app.Reminders.cards += tv.sintonia.app.data.Reminder(key = if (g) "gol9" else "x9", title = if (g) "Gol: Flamengo!" else "Flamengo x Palmeiras", label = if (g) "Flamengo 1 x 0 Palmeiras" else "Brasileirão", start = System.currentTimeMillis() + 300_000, sourceId = 1, rid = "101", channel = "ESPN 2 HD", auto = false) }
+            // A janela deixa de ouvir o mouse de verdade: a pessoa pode usar o computador durante o teste.
+            "surda" -> com.sun.jna.Function.getFunction("user32", "EnableWindow").invokeInt(arrayOf(com.sun.jna.Native.getWindowPointer(w), 0))
             "janelas" -> File(dir, "resposta.txt").appendText(shots.filter { it.value.isDisplayable }.map { "${it.key}=${it.value.bounds}" }.joinToString("\n") + "\n")
             "mede" -> { val p = Playing.all.filterIsInstance<androidx.media3.exoplayer.ExoPlayer>().lastOrNull { it.frame != null }; File(dir, "resposta.txt").appendText(Meter.run(b.toLong()) { p?.frame } + "\n") }
             "inteira" -> { val s = shot(w); val im = java.awt.image.BufferedImage(w.width, w.height, 1); im.createGraphics().drawImage(s, 0, 0, null); javax.imageio.ImageIO.write(im, "png", File(dir, "$b.png")) }
@@ -36,6 +38,10 @@ object Test { var vm: tv.sintonia.app.AppVm? = null; val shots = HashMap<String,
                     d(MouseEvent.MOUSE_PRESSED, x, InputEvent.BUTTON1_DOWN_MASK); for (n in 1..12) { Thread.sleep(16); d(MouseEvent.MOUSE_DRAGGED, x + (to - x) * n / 12, InputEvent.BUTTON1_DOWN_MASK) }; d(MouseEvent.MOUSE_RELEASED, to, 0) }
                 val bt = if (a == "direito") 3 else 1; val mask = if (bt == 3) InputEvent.BUTTON3_DOWN_MASK else InputEvent.BUTTON1_DOWN_MASK
                 if (a == "clique" || a == "direito" || a == "duplo") repeat(if (a == "duplo") 2 else 1) { m(MouseEvent.MOUSE_PRESSED, bt, mask, it + 1); Thread.sleep(40); m(MouseEvent.MOUSE_RELEASED, bt, 0, it + 1); Thread.sleep(60) } }
+            // Puxa pelo ponto x,y da janela (em pontos dela) e anda dx,dy na tela.
+            "puxa" -> { val (x, y, dx, dy) = b.split(' ').map { it.toInt() }; val o = t.locationOnScreen
+                fun d(id: Int, k: Int, mask: Int, bt: Int) = SwingUtilities.invokeAndWait { val s = t.locationOnScreen; val ax = o.x + x + dx * k / 12; val ay = o.y + y + dy * k / 12; t.dispatchEvent(MouseEvent(t, id, System.currentTimeMillis(), mask, ax - s.x, ay - s.y, ax, ay, 1, false, bt)) }
+                d(MouseEvent.MOUSE_MOVED, 0, 0, 0); Thread.sleep(60); d(MouseEvent.MOUSE_PRESSED, 0, InputEvent.BUTTON1_DOWN_MASK, 1); for (k in 1..12) { Thread.sleep(16); d(MouseEvent.MOUSE_DRAGGED, k, InputEvent.BUTTON1_DOWN_MASK, 0) }; d(MouseEvent.MOUSE_RELEASED, 12, 0, 1); Thread.sleep(120) }
             "foto" -> { val r = w.bounds; val o = t.locationOnScreen; val im = java.awt.image.BufferedImage(t.width, t.height, 1); val g = im.createGraphics(); g.drawImage(shot(w), r.x - o.x, r.y - o.y, null); g.dispose(); javax.imageio.ImageIO.write(im, "png", File(dir, "$b.png")) }
             "tamanho" -> SwingUtilities.invokeAndWait { val (x, y, ww, h) = b.split(' ').map { it.toInt() }; w.setBounds(x, y, ww, h) }
             "vm" -> SwingUtilities.invokeAndWait { File(dir, "resposta.txt").appendText(vm!!.let { v -> "tela=${v.stack.toList()} cheia=${v.fullscreen} mini=${v.mini} canal=${v.live.channel?.name} estado=${v.live.status} msg=${v.message} ocupado=${v.busy}\n" }) } } }

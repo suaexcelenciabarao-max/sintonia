@@ -35,4 +35,4 @@ object R {
         const val av_vovo = "img/av_vovo.webp"
     }
 }
-object BuildConfig { const val PHONE = false; const val VERSION_NAME = "1.0 beta"; const val VERSION_CODE = 240; const val APPLICATION_ID = "tv.sintonia.app"; const val UPDATE_URL = "https://raw.githubusercontent.com/suaexcelenciabarao-max/sintonia/main/atualizacao/windows.json"; const val DEBUG = false }
+object BuildConfig { const val PHONE = false; const val VERSION_NAME = "1.0 beta 2"; const val VERSION_CODE = 241; const val APPLICATION_ID = "tv.sintonia.app"; const val UPDATE_URL = "https://raw.githubusercontent.com/suaexcelenciabarao-max/sintonia/main/atualizacao/windows.json"; const val DEBUG = false }

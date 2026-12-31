@@ -1,7 +1,7 @@
 #!/bin/bash
 # Compila, junta Java e mpv numa pasta e faz o instalador de um arquivo só. Saída em pacote/.
 set -e  # precisa de: JAVA_HOME com o JDK 17, e libmpv-2.dll em baixado/mpv. Antes: python traz.py e, em app/, gradle libs
-cd "$(dirname "$0")"; JB="$JAVA_HOME/bin"; L=app/build/libs-prontas; V="1.0 beta"; N=1.0.0
+cd "$(dirname "$0")"; JB="$JAVA_HOME/bin"; L=app/build/libs-prontas; V="1.0 beta 2"; N=1.0.1
 rm -rf pacote; mkdir -p pacote/jar
 for j in $L/*.jar; do [ "$(basename $j)" = sintonia-windows.jar ] || cp "$j" pacote/jar/; done
 "$JB/jar" cf pacote/jar/sintonia-tv.jar -C app/build/classes/kotlin/main . -C app/build/resources/main .
@@ -23,5 +23,5 @@ with zipfile.ZipFile('pacote/pacote.zip','w',zipfile.ZIP_DEFLATED,compresslevel=
     for r,_,f in os.walk(b):
         for n in f: p=os.path.join(r,n); z.write(p,os.path.relpath(p,b))
 X
-$CSC $R -resource:pacote\\pacote.zip,pacote.zip "-out:pacote\\Sintonia 1 beta.exe" instalador\\Instalar.cs
+$CSC $R -resource:pacote\\pacote.zip,pacote.zip "-out:pacote\\Sintonia 1 beta 2.exe" instalador\\Instalar.cs
 ls -la pacote/*.exe; du -sh "$P"

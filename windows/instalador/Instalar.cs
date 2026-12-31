@@ -15,8 +15,8 @@ class Tela : Form {
     Application.EnableVisualStyles(); Application.Run(new Tela(!instala)); return 0; }
   static Stream Pacote() { return Assembly.GetExecutingAssembly().GetManifestResourceStream("pacote.zip"); }
   // ---- A tela: desenhada à mão, no estilo do Sintonia.
-  const string Versao = "1.0 beta"; static string Foto; static bool Ensaio;
-  static readonly string[] Novidades = { "Grave e guarde direto em Downloads", "Janelinha com imagem lisa, sem falhas", "Episódios com a mesma cara dentro do vídeo", "Tela cheia que vai e volta direito" };
+  const string Versao = "1.0 beta 2"; static string Foto; static bool Ensaio;
+  static readonly string[] Novidades = { "Janelinha solta: arraste para onde quiser", "Aumente e diminua puxando os cantos ou as bordas", "Vale para um canal, filme ou multitelas", "Ela lembra o lugar e o tamanho que você deixou" };
   static readonly Color Fundo = Color.FromArgb(11, 13, 18), Laranja = Color.FromArgb(255, 107, 74), Claro = Color.FromArgb(244, 246, 250), Apagado = Color.FromArgb(154, 163, 178);
   enum Passo { Inicio, Andando, Pronto, Erro }
   [DllImport("user32.dll")] static extern bool SetProcessDPIAware(); [DllImport("user32.dll")] static extern bool ReleaseCapture(); [DllImport("user32.dll")] static extern IntPtr SendMessage(IntPtr h, int m, IntPtr w, IntPtr l);

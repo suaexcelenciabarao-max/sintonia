@@ -101,7 +101,7 @@ feito em português para <b>Android TV</b>, <b>celular Android</b> e <b>Windows<
 | Recurso | O que faz |
 |:--|:--|
 | **Dois monitores** | Divida a multitela: duas em cada monitor, ou o jogo em um e as estatísticas no outro |
-| **Janelinha** | O vídeo fica por cima enquanto você usa o computador |
+| **Janelinha** | Um canal, filme ou a multitela por cima dos outros programas. Arraste para onde quiser e puxe os cantos para aumentar ou diminuir |
 | **Mouse e teclado** | Arraste as fileiras com o mouse, volte com o botão direito e use F11 para tela cheia |
 | **Gravação em MP4** | Guarde no computador ou mande para o celular |
 

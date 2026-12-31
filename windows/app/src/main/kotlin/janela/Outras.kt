@@ -4,7 +4,6 @@ import androidx.compose.animation.*
 import androidx.compose.foundation.background
 import androidx.compose.foundation.border
 import androidx.compose.foundation.layout.*
-import androidx.compose.foundation.window.WindowDraggableArea
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.rounded.Close
 import androidx.compose.material.icons.rounded.OpenInFull
@@ -59,7 +58,7 @@ object WallFull { val on = mutableStateListOf(true, true) }
 }
 
 /** A janelinha por cima dos outros programas, sempre a mesma: arrasta, muda de tamanho, fecha e volta com dois cliques. [who]: "mini" ou "multi". */
-@Composable private fun Small(who: String, name: String, close: () -> Unit, grow: () -> Unit, content: @Composable () -> Unit) { val prefs = App.it.prefs; val size = remember { prefs.getInt("mini_w", 480).coerceIn(320, 1200) }
+@Composable private fun Small(who: String, name: String, close: () -> Unit, grow: () -> Unit, content: @Composable () -> Unit) { val prefs = App.it.prefs; val size = remember { prefs.getInt("mini_w", 480).coerceIn(LITTLE, screens().maxOf(::widest)) }
     val at = remember { val tall = size * 9 / 16; val x = prefs.getInt("${who}_x", Int.MIN_VALUE); val y = prefs.getInt("${who}_y", 0); val w = floor(screenOf(if (Wall.flip) 1 else 0))
         // O lugar guardado só vale se ainda existir: um monitor pode ter sido desligado.
         val r = if (x != Int.MIN_VALUE && screens().any { it.contains(Rectangle(x, y, size, tall)) }) Rectangle(x, y, size, tall) else Rectangle(w.x + w.width - size - 24, w.y + w.height - tall - 24, size, tall)
@@ -69,13 +68,14 @@ object WallFull { val on = mutableStateListOf(true, true) }
     val state = rememberWindowState(position = at, size = DpSize(size.dp, (size * 9 / 16).dp)); val first = remember { state.position to state.size }
     LaunchedEffect(state.position, state.size) { delay(500); if (state.position to state.size != first) prefs.edit().putInt("mini_w", state.size.width.value.toInt()).putInt("${who}_x", state.position.x.value.toInt()).putInt("${who}_y", state.position.y.value.toInt()).apply() }
     // Sem foco: abrir a janelinha não tira o teclado de onde a pessoa está.
-    Window(close, state, title = "Sintonia · $name", icon = icon, undecorated = true, alwaysOnTop = true, focusable = false) { LaunchedEffect(Unit) { window.minimumSize = java.awt.Dimension(320, 180); Desk.windows[window] = who; Test.start(window, who) }
+    Window(close, state, title = "Sintonia · $name", icon = icon, undecorated = true, resizable = false, alwaysOnTop = true, focusable = false) { val hold = remember { Hold() }; LaunchedEffect(Unit) { window.minimumSize = java.awt.Dimension(LITTLE, LITTLE * 9 / 16); Desk.windows[window] = who; Test.start(window, who) }
         var on by remember { mutableStateOf(true) }; var n by remember { mutableIntStateOf(0) }; LaunchedEffect(n) { on = true; delay(2_500); on = false }
-        CompositionLocalProvider(LocalWhere provides who, LocalDensity provides Density(LocalDensity.current.density * 1.25f, 1f)) { WindowDraggableArea(Modifier.fillMaxSize()) { Box(Modifier.fillMaxSize().background(Color.Black).seen { n++ }.wheel().twice(grow)) { content()
+        CompositionLocalProvider(LocalWhere provides who, LocalDensity provides Density(LocalDensity.current.density * 1.25f, 1f)) { Box(Modifier.fillMaxSize().loose(window, hold)) { Box(Modifier.fillMaxSize().background(Color.Black).seen { n++ }.wheel().twice(grow)) { content()
             AnimatedVisibility(on, enter = fadeIn(), exit = fadeOut()) { Box(Modifier.fillMaxSize()) {
                 T(name, 11.sp, bold = true, modifier = Modifier.align(Alignment.TopStart).padding(8.dp).widthIn(max = 150.dp).clip(Pill).background(Color(0xB30B0D12)).padding(10.dp, 4.dp))
                 Box(Modifier.align(Alignment.TopEnd).padding(top = 8.dp, end = 46.dp)) { RoundOut(Icons.Rounded.OpenInFull, grow) }
-                Box(Modifier.align(Alignment.BottomCenter).padding(8.dp).clip(Pill).background(Color(0xCC0B0D12)).padding(horizontal = 4.dp)) { VolumeOut(70) } } }
+                Grip(Modifier.align(Alignment.BottomEnd).padding(5.dp))
+                Box(Modifier.align(Alignment.BottomCenter).padding(8.dp).holds(hold).clip(Pill).background(Color(0xCC0B0D12)).padding(horizontal = 4.dp)) { VolumeOut(70) } } }
             // O fechar fica sempre à vista.
             Box(Modifier.align(Alignment.TopEnd).padding(8.dp)) { RoundOut(Icons.Rounded.Close, close) } } } }
     }
